@@ -65,38 +65,36 @@ Feel free to reach out to discuss **ideas** or ask research-related questions �
 ## 🕑 Wakatime Stats:
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-17%20hrs%2041%20mins-blue?style=flat)
-
 **🐱 My GitHub Data** 
 
 > 📦 ? Used in GitHub's Storage 
  > 
-> 🏆 27 Contributions in the Year 2026
+> 🏆 69 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 9 Public Repositories 
+> 📜 10 Public Repositories 
  > 
 > 🔑 0 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                20 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.20 % 
-🌆 Daytime                49 commits          ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
-🌃 Evening                73 commits          █████████░░░░░░░░░░░░░░░░   37.24 % 
-🌙 Night                  54 commits          ███████░░░░░░░░░░░░░░░░░░   27.55 % 
+🌞 Morning                20 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 % 
+🌆 Daytime                74 commits          ███████░░░░░░░░░░░░░░░░░░   27.61 % 
+🌃 Evening                111 commits         ██████████░░░░░░░░░░░░░░░   41.42 % 
+🌙 Night                  63 commits          ██████░░░░░░░░░░░░░░░░░░░   23.51 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   36 commits          █████░░░░░░░░░░░░░░░░░░░░   18.37 % 
-Tuesday                  97 commits          ████████████░░░░░░░░░░░░░   49.49 % 
-Wednesday                33 commits          ████░░░░░░░░░░░░░░░░░░░░░   16.84 % 
-Thursday                 14 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
-Friday                   13 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
-Saturday                 0 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Sunday                   3 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
+Monday                   40 commits          ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
+Tuesday                  97 commits          █████████░░░░░░░░░░░░░░░░   36.19 % 
+Wednesday                55 commits          █████░░░░░░░░░░░░░░░░░░░░   20.52 % 
+Thursday                 31 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
+Friday                   17 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.34 % 
+Saturday                 12 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
+Sunday                   16 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.97 % 
 ```
 
 
@@ -127,9 +125,10 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Python** 
 
 ```text
-Python                   4 repos             █████████████████░░░░░░░░   66.67 % 
-HTML                     1 repo              ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
-R                        1 repo              ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+Python                   4 repos             ██████████████░░░░░░░░░░░   57.14 % 
+TypeScript               1 repo              ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
+HTML                     1 repo              ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
+R                        1 repo              ████░░░░░░░░░░░░░░░░░░░░░   14.29 % 
 ```
 
 
